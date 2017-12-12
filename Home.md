@@ -1,4 +1,4 @@
-This site is being used to experiment with various AI cloud services.
+This site is being used to experiment with making various AI cloud services available for programs by children. The speech input and output Snap! blocks work in Chrome without an account. The vision services, however, require a key that can be obtained for free from nany vision service providers.
 
 **IBM Watson's Cognitive Solutions.** You can get a free key to use it. There is a [free 12-month account for academic faculty/staff](https://ibm.onthehub.com/WebStore/OfferingDetails.aspx?o=b46379bb-0463-e611-9420-b8ca3a5db7a1) and a [shorter free trial for all](https://developer.ibm.com/sso/bmregistration/?lang=en_US&ca=IBMEcoDWW-_-AI-_-Website-_-CloudOffer). The free version allows [250 vision queries per day](https://console.ng.bluemix.net/catalog/services/visual-recognition/).
 
